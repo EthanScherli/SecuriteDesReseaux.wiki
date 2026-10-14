@@ -5,3 +5,6 @@ Mission 4
 Recherches de flags
 
 <img width="799" height="446" alt="image" src="https://github.com/user-attachments/assets/2e3f3cd5-148e-4a9b-ad4f-3fb1a8bc603d" />
+
+<img width="1091" height="520" alt="image" src="https://github.com/user-attachments/assets/3c26cc4c-72a4-4c7c-87d6-6c622946189f" />
+
