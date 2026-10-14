@@ -8,3 +8,9 @@ Recherches de flags
 
 <img width="1091" height="520" alt="image" src="https://github.com/user-attachments/assets/3c26cc4c-72a4-4c7c-87d6-6c622946189f" />
 
+
+Réalisation du phising kit 
+
+<img width="1359" height="275" alt="image" src="https://github.com/user-attachments/assets/f387cd05-a646-4d53-8b87-35430e083cc4" />
+
+
