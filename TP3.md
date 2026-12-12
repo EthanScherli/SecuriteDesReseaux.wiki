@@ -12,3 +12,17 @@ En activant le routage IP (`ip_forward=1`) et en empoisonnant simultanément les
 <img width="1732" height="107" alt="image" src="https://github.com/user-attachments/assets/91d37a23-7c7d-4226-ad62-43129827346c" />
 
 <img width="1277" height="801" alt="image" src="https://github.com/user-attachments/assets/e973e3ef-64a4-4d0a-ac22-86909923d32e" />
+
+
+### 2.1 Empoisonnement du cache DNS local (`www.example.net`)
+
+<img width="1386" height="507" alt="image" src="https://github.com/user-attachments/assets/31bc3e70-35e3-4da5-af6e-1c7efb34d24c" />
+
+### 3.2 Impact : indisponibilité du service Telnet pour un utilisateur
+
+<img width="907" height="615" alt="image" src="https://github.com/user-attachments/assets/b3b01aee-c916-44a3-9098-6183ccb570e5" />
+
+<img width="1221" height="807" alt="image" src="https://github.com/user-attachments/assets/f7f03697-b74a-449b-a382-729a31f66de2" />
+
+
+
