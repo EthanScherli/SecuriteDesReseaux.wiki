@@ -7,3 +7,11 @@
 
 ## Mission 3 — Exécution de code arbitraire par XSS Stockée
 <img width="1169" height="711" alt="image" src="https://github.com/user-attachments/assets/169dca81-ed95-4682-8316-fc0b395dab23" />
+
+
+## Synthèse des mécanismes et défenses
+
+| Attaque | Mécanisme (qui exécute quoi) | Défense principale |
+|---|---|---|
+| **SQL Injection (Login / UNION)** | Le serveur SGBD exécute une instruction SQL modifiée par la saisie utilisateur. | Requêtes paramétrées + droits BDD minimaux |
+| **XSS Stockée (Admin)** | Le navigateur de la victime (admin) exécute du code HTML/JS enregistré en base. | Encodage en sortie + CSP + cookies `HttpOnly` |
