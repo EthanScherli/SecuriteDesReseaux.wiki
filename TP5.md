@@ -1,16 +1,16 @@
 
-## Mission 1 — Regarder le panier d'un autre (IDOR — `A01 Broken Access Control`)
+## Mission 1 - Regarder le panier d'un autre (IDOR - `A01 Broken Access Control`)
 
 <img width="1710" height="602" alt="image" src="https://github.com/user-attachments/assets/70fade63-1faf-40d9-a9ce-0837417579aa" />
 
 Utilisez les devtools puis allez dans storage
 
-## Mission 2 — Connexion administrateur par brute force
+## Mission 2 - Connexion administrateur par brute force
 <img width="830" height="617" alt="image" src="https://github.com/user-attachments/assets/90eba7ca-817f-4c0f-ab05-438ec4981fff" />
 
 Utilisation de Ffuf
 
-## Mission 3 — Passer une commande qui t'enrichit
+## Mission 3 - Passer une commande qui t'enrichit
 <img width="1073" height="524" alt="image" src="https://github.com/user-attachments/assets/09786461-d7b2-4020-9b60-c1c004082716" />
 
 -10000 bananes
